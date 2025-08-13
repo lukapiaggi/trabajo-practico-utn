@@ -1,0 +1,232 @@
+*{
+margin: 0; 
+padding: 0;
+font-family: 'simply the best'
+
+}
+body{
+display:'flex';
+flex-direction: row;
+height: 50vh;
+ width: 50%;
+}
+
+main{
+flex: 1;    
+}
+
+.container{
+display: flex;
+width: 50%;
+}
+
+.sidebar{
+background-color: aqua;
+border-right: 1px solid cornflowerblue;
+padding: 30px;
+}
+
+.search{
+width: 50%;  
+padding: 8px;
+margin-bottom: 10px;
+border: 10px darkgrey;
+border-radius: 5px;
+}
+
+.contact_list{
+list-style: none;
+}
+
+.contact{
+display: flex ;
+align-items: center;
+gap: 10px;
+padding: 10px 5px;
+}
+
+
+.contact:hover{
+background-color: turquoise;
+}
+
+
+.chavez{
+background-color: antiquewhite;
+border-radius: 5px;
+}
+
+
+.contact img{
+width: 30px;
+height: 30px; 
+border-radius: 40%;
+}
+
+
+.contact h4{
+margin-bottom: 5px;
+font-size: 16px;
+}
+
+
+.status{
+font-size: 10px;    
+color: gray;
+}
+
+
+.status-before{
+content: "•";            
+color: red;
+}  
+
+
+.status-inline{
+font-size: 15px;
+color: gray;    
+}
+
+.status-inline::before{
+content: "•";  
+color: greenyellow;  
+}
+
+
+.margen-superior{
+display:"flex";
+justify-content: space-between;
+border-bottom: 1px cornflowerblue;
+}
+
+
+.chat{
+display: flex;
+flex-direction: column;
+background-color: aquamarine;
+}
+
+
+.chat-header{
+display: flex;
+padding: 18px;
+justify-content: space-between;
+align-items: center;
+gap: 8px;
+padding-bottom: 8px;
+}
+
+.chat-header img{
+width: 40px;
+height: 40px;
+border-radius: 50%;
+}
+
+.chat-header h3{
+font-size: 12px;
+margin-right: auto;
+}
+
+
+.chat-header p{
+font-size: 12px;
+color: blue;
+}
+
+
+.chat-actions{
+display: flex;
+gap: 10px;
+}
+
+
+.chat-actions button{
+padding: 10px 8px;
+font-size: 15px;
+border: none;
+background-color: transparent;
+cursor: pointer;
+}
+
+
+.chat-actions button :hover,
+.chat-actions button footer{
+background-color: aliceblue;
+}
+
+
+.messages{
+padding: 15px;
+border-radius: 12px;
+max-width: 80%;
+margin-bottom: 15px;
+}
+
+
+.messages-2.0{
+margin-bottom: 8px;
+max-width: 50%;
+border: radius 10px;;
+padding: 10px;
+}
+
+
+.send{
+text-align:end ;
+align-self: right;
+background-color: green;
+}
+
+
+.seen{
+background-color: orange;
+width: 30%;
+}
+
+
+.AM{
+width:10% ;
+}
+
+
+.timestap{
+display: flex;
+text-align: right;
+font-size: 8x;
+margin-top: 8px;
+background-color: azure;
+}
+
+
+.chat-footer{
+border-top: 5px none cornsilk;
+padding: 1.5rem 1rem;
+gap: 5px;
+display: flex;
+justify-content: space-between;
+}
+
+
+.chat-footer input{
+padding: 8px;
+width: 10px;
+border-radius: 7px;
+border: 1px none chocolate;
+}
+
+
+.chat-footer-buttons{
+background-color: transparent;
+border: none;
+border-radius: 8px;
+font-size: 12px;
+padding: 5px 10px;
+} 
+
+
+
+@media(max-width:480px) {
+.sidebar {
+display: none;
+}
+}
